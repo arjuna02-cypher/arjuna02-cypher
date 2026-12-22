@@ -21,10 +21,6 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=arjuna02-cypher&amp;bg_color=0b1220&amp;color=38bdf8&amp;line=7dd3fc&amp;point=f8fafc&amp;area_color=0ea5e9&amp;area_opacity=0.12&amp;hide_border=true" alt="Activity graph"/>
-
-<br/>
-
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black" alt="JavaScript"/>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML"/>
