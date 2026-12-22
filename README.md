@@ -39,8 +39,33 @@
 
 | Project | Description | Links |
 | --- | --- | --- |
-| **StarrK Portfolio** | Responsive portfolio site, HTML/CSS, deployed with GitHub Pages | [Live](https://arjuna02-cypher.github.io/) · [Code](https://github.com/arjuna02-cypher/arjuna02-cypher.github.io) |
-| **Flashcard Study App** | Pure-Python spaced-repetition quiz with SQLite storage, unit tests, and a browser demo. Runs on macOS, Windows & Linux | [Live](https://arjuna02-cypher.github.io/flashcard-study-app/) · [Code](https://github.com/arjuna02-cypher/flashcard-study-app) |
+| **⭐ Flashcard Study App** *(featured)* | Cross-platform desktop app + CLI in pure Python, SQLite spaced repetition, 17 tests with macOS/Windows/Linux CI, localhost-only security, PDF install guide | [Live demo](https://arjuna02-cypher.github.io/flashcard-study-app/) · [Code](https://github.com/arjuna02-cypher/flashcard-study-app) · [PDF guide](https://github.com/arjuna02-cypher/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf) |
+| **StarrK Portfolio** | Responsive portfolio site, HTML/CSS + JavaScript, deployed with GitHub Pages | [Live](https://arjuna02-cypher.github.io/) · [Code](https://github.com/arjuna02-cypher/arjuna02-cypher.github.io) |
+
+</details>
+
+<details>
+<summary><b>🚀 Quick start — Flashcard Study App (macOS / Windows / Linux)</b></summary>
+
+<br/>
+
+macOS / Linux:
+```bash
+git clone https://github.com/arjuna02-cypher/flashcard-study-app.git
+cd flashcard-study-app
+./run.sh              # desktop app
+./run.sh --cli study  # command line
+```
+
+Windows:
+```bat
+git clone https://github.com/arjuna02-cypher/flashcard-study-app.git
+cd flashcard-study-app
+run.bat               # desktop app
+run.bat --cli study   # command line
+```
+
+Zero pip installs · No account · Data stays local · [Full PDF guide](https://github.com/arjuna02-cypher/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf)
 
 </details>
 
