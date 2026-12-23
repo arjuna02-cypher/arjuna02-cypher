@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://arjuna02-cypher.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=ff8a3d" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mallikarjuna-verma-78a7a5425/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=ff8a3d" alt="LinkedIn"/></a>
   <a href="https://github.com/arjuna02-cypher?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=flat-square&logo=github&logoColor=ff8a3d" alt="Repositories"/></a>
   <a href="https://github.com/arjuna02-cypher/starrk-assistant"><img src="https://img.shields.io/badge/StarrK%20Assistant-0d1117?style=flat-square&logo=python&logoColor=ff8a3d" alt="StarrK Assistant"/></a>
   <a href="https://arjuna02-cypher.github.io/flashcard-study-app/"><img src="https://img.shields.io/badge/Flashcards%20Demo-0d1117?style=flat-square&logo=sqlite&logoColor=ff8a3d" alt="Flashcards Demo"/></a>
