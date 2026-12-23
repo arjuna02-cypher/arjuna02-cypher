@@ -1,69 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="StarrK technology stack matrix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 132" width="900" height="132" role="img" aria-label="Technology stack: Now, Learning Next, and Tools">
   <rect x="0.5" y="0.5" width="899" height="131" rx="12" fill="#0d1117" stroke="#222b38"/>
 
-  <!-- Column 1: Languages -->
+  <!-- Column 1: Now / Using -->
   <g transform="translate(26, 26)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">LANGUAGES</text>
+    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">USING NOW</text>
     <g transform="translate(0, 14)" font-size="11">
-      <rect x="0" y="0" width="76" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="38" y="17" text-anchor="middle" fill="#e6edf3">Python</text>
-      <rect x="84" y="0" width="98" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="133" y="17" text-anchor="middle" fill="#e6edf3">JavaScript</text>
-      <rect x="190" y="0" width="66" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="223" y="17" text-anchor="middle" fill="#e6edf3">HTML5</text>
+      <rect x="0" y="0" width="60" height="26" rx="6" fill="#1a120d" stroke="#ff7b29" stroke-opacity="0.55"/>
+      <text x="30" y="17" text-anchor="middle" fill="#ffad70" font-weight="700">C++</text>
+      <rect x="68" y="0" width="76" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="106" y="17" text-anchor="middle" fill="#e6edf3">Python</text>
+      <rect x="152" y="0" width="102" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="203" y="17" text-anchor="middle" fill="#e6edf3">JavaScript</text>
 
-      <rect x="0" y="34" width="60" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="30" y="51" text-anchor="middle" fill="#e6edf3">CSS3</text>
-      <rect x="68" y="34" width="66" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="101" y="51" text-anchor="middle" fill="#e6edf3">Swift</text>
-      <rect x="142" y="34" width="58" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="171" y="51" text-anchor="middle" fill="#e6edf3">C++</text>
-      <rect x="208" y="34" width="48" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="232" y="51" text-anchor="middle" fill="#e6edf3">SQL</text>
+      <rect x="0" y="34" width="66" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="33" y="51" text-anchor="middle" fill="#e6edf3">HTML5</text>
+      <rect x="74" y="34" width="60" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="104" y="51" text-anchor="middle" fill="#e6edf3">CSS3</text>
+      <rect x="142" y="34" width="76" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="180" y="51" text-anchor="middle" fill="#e6edf3">SQLite</text>
     </g>
   </g>
 
   <line x1="312" y1="20" x2="312" y2="112" stroke="#1e2733"/>
 
-  <!-- Column 2: Systems & AI -->
+  <!-- Column 2: Learning Next -->
   <g transform="translate(336, 26)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">SYSTEMS &amp; AI</text>
+    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">LEARNING NEXT</text>
     <g transform="translate(0, 14)" font-size="11">
-      <rect x="0" y="0" width="76" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="38" y="17" text-anchor="middle" fill="#e6edf3">Ollama</text>
-      <rect x="84" y="0" width="74" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="121" y="17" text-anchor="middle" fill="#e6edf3">SQLite</text>
-      <rect x="166" y="0" width="90" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="211" y="17" text-anchor="middle" fill="#e6edf3">Tailscale</text>
+      <rect x="0" y="0" width="62" height="26" rx="6" fill="#161b22" stroke="#ff8a3d" stroke-opacity="0.38"/>
+      <text x="31" y="17" text-anchor="middle" fill="#e6edf3">DSA</text>
+      <rect x="70" y="0" width="72" height="26" rx="6" fill="#161b22" stroke="#ff8a3d" stroke-opacity="0.38"/>
+      <text x="106" y="17" text-anchor="middle" fill="#e6edf3">NumPy</text>
+      <rect x="150" y="0" width="62" height="26" rx="6" fill="#161b22" stroke="#ff8a3d" stroke-opacity="0.38"/>
+      <text x="181" y="17" text-anchor="middle" fill="#e6edf3">Rust</text>
 
-      <rect x="0" y="34" width="84" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="42" y="51" text-anchor="middle" fill="#e6edf3">Three.js</text>
-      <rect x="92" y="34" width="92" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="138" y="51" text-anchor="middle" fill="#e6edf3">MediaPipe</text>
-      <rect x="192" y="34" width="64" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="224" y="51" text-anchor="middle" fill="#e6edf3">FastAPI</text>
+      <rect x="0" y="34" width="122" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="61" y="51" text-anchor="middle" fill="#c9d1d9">Deep Python</text>
+      <rect x="130" y="34" width="88" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="174" y="51" text-anchor="middle" fill="#c9d1d9">PyCharm</text>
     </g>
   </g>
 
   <line x1="622" y1="20" x2="622" y2="112" stroke="#1e2733"/>
 
-  <!-- Column 3: Delivery & OS -->
+  <!-- Column 3: Tools & OS -->
   <g transform="translate(646, 26)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">DELIVERY &amp; OS</text>
+    <text x="0" y="0" fill="#ffad70" font-size="10" letter-spacing="1.6" font-weight="700">TOOLS &amp; OS</text>
     <g transform="translate(0, 14)" font-size="11">
-      <rect x="0" y="0" width="58" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="29" y="17" text-anchor="middle" fill="#e6edf3">Git</text>
-      <rect x="66" y="0" width="100" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="116" y="17" text-anchor="middle" fill="#e6edf3">GH Actions</text>
-      <rect x="174" y="0" width="54" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
-      <text x="201" y="17" text-anchor="middle" fill="#e6edf3">Pages</text>
+      <rect x="0" y="0" width="56" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="28" y="17" text-anchor="middle" fill="#e6edf3">Git</text>
+      <rect x="64" y="0" width="98" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="113" y="17" text-anchor="middle" fill="#e6edf3">GH Actions</text>
+      <rect x="170" y="0" width="58" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="199" y="17" text-anchor="middle" fill="#e6edf3">Pages</text>
 
-      <rect x="0" y="34" width="72" height="26" rx="6" fill="#161b22" stroke="#ff7b29" stroke-opacity="0.45"/>
-      <text x="36" y="51" text-anchor="middle" fill="#ffad70">macOS</text>
-      <rect x="80" y="34" width="78" height="26" rx="6" fill="#161b22" stroke="#ff7b29" stroke-opacity="0.45"/>
-      <text x="119" y="51" text-anchor="middle" fill="#ffad70">Windows</text>
-      <rect x="166" y="34" width="62" height="26" rx="6" fill="#161b22" stroke="#ff7b29" stroke-opacity="0.45"/>
-      <text x="197" y="51" text-anchor="middle" fill="#ffad70">Linux</text>
+      <rect x="0" y="34" width="72" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="36" y="51" text-anchor="middle" fill="#c9d1d9">macOS</text>
+      <rect x="80" y="34" width="78" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="119" y="51" text-anchor="middle" fill="#c9d1d9">Windows</text>
+      <rect x="166" y="34" width="62" height="26" rx="6" fill="#161b22" stroke="#2a3547"/>
+      <text x="197" y="51" text-anchor="middle" fill="#c9d1d9">Linux</text>
     </g>
   </g>
 </svg>
