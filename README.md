@@ -9,14 +9,15 @@
 <p>
   <a href="https://cypher-stark.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=ff8a3d" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mallikarjuna-verma-78a7a5425/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff8a3d" alt="LinkedIn"/></a>
-  <a href="https://github.com/cypher-stark?tab=repositories"><img src="https://img.shields.io/badge/ALL%20REPOS-0d1117?style=for-the-badge&logo=github&logoColor=ff8a3d" alt="Repositories"/></a>
   <a href="https://cypher-stark.github.io/campuskit/"><img src="https://img.shields.io/badge/CAMPUSKIT%20LIVE-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="CampusKit Live"/></a>
   <a href="https://cypher-stark.github.io/campuskit/#problem-window"><img src="https://img.shields.io/badge/DROP%20A%20PROBLEM-ff7b29?style=for-the-badge&logo=target&logoColor=0d1117" alt="Drop a Problem"/></a>
   <a href="https://github.com/cypher-stark/jarvis-assistant"><img src="https://img.shields.io/badge/JARVIS-0d1117?style=for-the-badge&logo=probot&logoColor=ff7b29" alt="JARVIS"/></a>
+  <a href="https://cypher-stark.github.io/flashcard-study-app/"><img src="https://img.shields.io/badge/FLASHCARDS-0d1117?style=for-the-badge&logo=sqlite&logoColor=4ade80" alt="Flashcards"/></a>
+  <a href="#how-every-repo-works-step-by-step"><img src="https://img.shields.io/badge/HOW%20REPOS%20WORK-0d1117?style=for-the-badge&logo=readthedocs&logoColor=38bdf8" alt="How Repos Work"/></a>
 </p>
 
 <a href="#-projects">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=700&color=FF7B29&center=true&vCenter=true&width=920&lines=STARRK+MODE+%3A+ON;SHIPPING+CAMPUSKIT+%E2%80%94+SKILLS+%2B+CLI+%2B+PDF+STUDIO;BUILDING+JARVIS+%E2%80%94+WIN+%C2%B7+MAC+%C2%B7+LINUX+%C2%B7+ANDROID;C%2B%2B+GRIND+ACTIVE+%7C+DSA+NEXT+%7C+RUST+LOCKED;NO+EXCUSES.+JUST+COMMITS." alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=700&color=FF7B29&center=true&vCenter=true&width=920&lines=STARRK+MODE+%3A+ON;CAMPUSKIT+%E2%80%94+SKILLS+%2B+CLI+%2B+OFFLINE+PDF+STUDIO;JARVIS+%E2%80%94+WIN+%C2%B7+MAC+%C2%B7+LINUX+%C2%B7+KOTLIN+ANDROID;FLASHCARDS+%E2%80%94+SQLITE+%2B+LEITNER+5-BOX+%2B+LOOPBACK+AUTH;C%2B%2B+GRIND+ACTIVE+%7C+DSA+NEXT+%7C+RUST+LOCKED" alt="Typing intro" />
 </a>
 
 <br/>
@@ -25,8 +26,8 @@
   <a href="https://github.com/cypher-stark"><img src="https://komarev.com/ghpvc/?username=cypher-stark&style=flat-square&color=ff7b29&label=PROFILE+VIEWS" alt="Profile views"/></a>
   <a href="https://github.com/cypher-stark?tab=followers"><img src="https://img.shields.io/github/followers/cypher-stark?style=flat-square&color=111827&labelColor=111827&logo=github&logoColor=ff8a3d&label=Followers" alt="Followers"/></a>
   <a href="https://github.com/cypher-stark?tab=stars"><img src="https://img.shields.io/github/stars/cypher-stark?style=flat-square&color=111827&labelColor=111827&logo=github&logoColor=ff8a3d&label=Stars" alt="Stars"/></a>
-  <a href="#-command-center"><img src="https://img.shields.io/badge/FOCUS-C%2B%2B_%2B_DSA-111827?style=flat-square&labelColor=111827&color=ff7b29" alt="Focus"/></a>
-  <a href="#-latest-launch--campuskit-student-super-repo"><img src="https://img.shields.io/badge/SHIPPING-CAMPUSKIT_%2B_JARVIS-111827?style=flat-square&labelColor=111827&color=38bdf8" alt="Shipping"/></a>
+  <a href="#how-every-repo-works-step-by-step"><img src="https://img.shields.io/badge/STEP--BY--STEP_GUIDES-4_REPOS-111827?style=flat-square&labelColor=111827&color=38bdf8" alt="Step by step"/></a>
+  <a href="#-command-center"><img src="https://img.shields.io/badge/CI_VERIFIED-WIN_MAC_LINUX-111827?style=flat-square&labelColor=111827&color=4ade80" alt="CI verified"/></a>
 </p>
 
 <br/>
@@ -34,6 +35,7 @@
 <sub>
   <b>NAVIGATE:</b> &nbsp;
   <a href="#-command-center">Command Center</a> &nbsp;·&nbsp;
+  <a href="#how-every-repo-works-step-by-step">How Repos Work</a> &nbsp;·&nbsp;
   <a href="#-latest-launch--campuskit-student-super-repo">CampusKit Live</a> &nbsp;·&nbsp;
   <a href="#-featured-build--jarvis">JARVIS</a> &nbsp;·&nbsp;
   <a href="#-projects">All Projects</a> &nbsp;·&nbsp;
@@ -47,7 +49,7 @@
 <br/>
 
 > [!IMPORTANT]
-> **LATEST SHIP:** <a href="https://cypher-stark.github.io/campuskit/"><b>CampusKit</b></a> — Cross-platform Student Super-Repo (First-Page Problem Window + Offline PDF `&lt;250KB` Studio + Terminal CLI + 5 Agent Skills).  
+> **LATEST SHIP:** <a href="https://cypher-stark.github.io/campuskit/"><b>CampusKit</b></a> — Student Super-Repo (First-Page Problem Window + Offline PDF `&lt;250KB` Studio + VivaGrill + CGPA-ROI + InternShield).  
 > **FLAGSHIP SYSTEM:** <a href="https://github.com/cypher-stark/jarvis-assistant"><b>JARVIS</b></a> — Voice AI assistant across Windows, macOS, Linux &amp; native Android.
 
 <br/>
@@ -69,7 +71,7 @@
 </table>
 </div>
 
-<a href="#-projects">
+<a href="#how-every-repo-works-step-by-step">
   <img src="./assets/divider.svg" width="100%" alt="Section divider"/>
 </a>
 
@@ -82,21 +84,79 @@
       <b><a href="https://github.com/cypher-stark/campuskit">CampusKit</a></b><br/>
       <sub>Student Super-Repo: Problem Drop Window, Offline PDF &lt;250KB Studio, VivaGrill, CGPA-ROI &amp; InternShield.</sub><br/><br/>
       <code>Python</code> <code>JS PWA</code> <code>Agent Skills</code><br/><br/>
-      <a href="https://cypher-stark.github.io/campuskit/">Live App →</a> · <a href="https://github.com/cypher-stark/campuskit">Repo →</a>
+      <a href="https://cypher-stark.github.io/campuskit/">Live App →</a> · <a href="https://github.com/cypher-stark/campuskit#how-campuskit-works-step-by-step">How It Works →</a>
     </td>
     <td width="33%" valign="top">
       <h3>🟠 FLAGSHIP AI</h3>
       <b><a href="https://github.com/cypher-stark/jarvis-assistant">JARVIS</a></b><br/>
       <sub>Real-time Voice AI Assistant for Windows, macOS &amp; Linux with Qt HUD, 3D Orb, Security Hardening &amp; Android app.</sub><br/><br/>
       <code>Python</code> <code>PyQt6</code> <code>Kotlin</code><br/><br/>
-      <a href="https://github.com/cypher-stark/jarvis-assistant">Repo →</a> · <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start-windows--macos--linux">Quick Start →</a>
+      <a href="https://github.com/cypher-stark/jarvis-assistant#how-jarvis-works-step-by-step">How It Works →</a> · <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start-windows--macos--linux">Quick Start →</a>
     </td>
     <td width="34%" valign="top">
-      <h3>🎯 CORE GRIND</h3>
-      <b>C++ • DSA • Rust</b><br/>
-      <sub>Algorithms, systems internals, memory safety, and shipping fast local-first software with zero fluff.</sub><br/><br/>
-      <code>C++</code> <code>DSA</code> <code>Rust</code><br/><br/>
-      <a href="#-stack">Tech Stack →</a> · <a href="https://cypher-stark.github.io/">Portfolio →</a>
+      <h3>🟢 LEITNER &amp; CORE</h3>
+      <b>Flashcards • Portfolio • DSA</b><br/>
+      <sub>Zero-dependency Python + SQLite spaced repetition (<a href="https://cypher-stark.github.io/flashcard-study-app/">Live</a>), GitHub Pages hub &amp; C++/DSA/Rust grind.</sub><br/><br/>
+      <code>SQLite</code> <code>C++</code> <code>Rust</code><br/><br/>
+      <a href="https://github.com/cypher-stark/flashcard-study-app#how-flashcard-study-app-works-step-by-step">Flashcards Flow →</a> · <a href="https://cypher-stark.github.io/">Portfolio →</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## How Every Repo Works (Step-by-Step)
+
+<div align="center">
+  <a href="#-projects">
+    <img src="./assets/repos-blueprint.svg" width="100%" alt="How Every Repo Works — Step-by-Step Architecture"/>
+  </a>
+</div>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>01 · <a href="https://github.com/cypher-stark/campuskit#how-campuskit-works-step-by-step">CampusKit</a> (3 Surfaces, Zero Cloud)</h4>
+      <sub>
+        <b>Step 1:</b> Open <a href="https://cypher-stark.github.io/campuskit/">Web PWA</a> (<code>?tab=</code> deep-link via <code>syncTabFromUrl</code>), CLI (<code>./bin/campuskit</code>), or 5 <code>SKILL.md</code> packs.<br/>
+        <b>Step 2:</b> Drop a problem on Page 1 (<code>localStorage</code> or atomic <code>data/problems.json</code>) or select scans/code/grades/JD.<br/>
+        <b>Step 3:</b> Runs locally — whiteboard cleanup + binary-search <code>&lt;250KB</code> PDF builder, repo VivaGrill AST/regex walk, CGPA-ROI leverage solver, or InternShield scam scoring.<br/>
+        <b>Step 4:</b> Outputs ready PDF, Skill Prompt, or 1-click GitHub Issue; <code>sw.js</code> caches offline.<br/><br/>
+        <a href="https://github.com/cypher-stark/campuskit#how-campuskit-works-step-by-step">Read Full Step-by-Step →</a>
+      </sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>02 · <a href="https://github.com/cypher-stark/jarvis-assistant#how-jarvis-works-step-by-step">JARVIS Assistant</a> (Voice + Guardrails + Android)</h4>
+      <sub>
+        <b>Step 1:</b> Boot &amp; auto-discover <code>actions/*.py</code> + <code>plugins/*.py</code> with <code>TOOL</code> schemas + recalled memory.<br/>
+        <b>Step 2:</b> Capture input via Wake Word, <code>Ctrl+Space</code> PTT, or HUD while <code>EchoGuard</code> blocks self-echo.<br/>
+        <b>Step 3:</b> Route to Gemini Live (auto model-ladder) or offline Whisper + Ollama/LLM + Piper TTS.<br/>
+        <b>Step 4:</b> Strip credentials, sandbox untrusted web data, gate power actions with <code>confirm_gate</code> &amp; <code>undo_stack</code>, render PyQt6 + 3D Orb, and sync via AES-256-GCM Dashboard or <code>:8765</code> Kotlin Android app.<br/><br/>
+        <a href="https://github.com/cypher-stark/jarvis-assistant#how-jarvis-works-step-by-step">Read Full Step-by-Step →</a>
+      </sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>03 · <a href="https://github.com/cypher-stark/flashcard-study-app#how-flashcard-study-app-works-step-by-step">Flashcard Study App</a> (SQLite + Leitner Engine)</h4>
+      <sub>
+        <b>Step 1:</b> <code>./run.sh</code> / <code>run.bat</code> opens SQLite <code>flashcards.db</code> (<code>chmod 600</code>, <code>idx_cards_due</code>) and seeds 8 starter cards.<br/>
+        <b>Step 2:</b> <code>desktop.py</code> binds <code>127.0.0.1</code> + 256-bit <code>X-StarrK-Token</code> + Host/Origin/CSP lock.<br/>
+        <b>Step 3:</b> <code>get_due_cards()</code> fetches cards where <code>due &lt;= today()</code> for flip-and-grade review (Desktop or CLI).<br/>
+        <b>Step 4:</b> <code>review_card()</code> promotes remembered cards across Boxes 1→5 (<code>0/1/3/7/14</code> days) or resets misses to Box 1.<br/><br/>
+        <a href="https://github.com/cypher-stark/flashcard-study-app#how-flashcard-study-app-works-step-by-step">Read Full Step-by-Step →</a>
+      </sub>
+    </td>
+    <td width="50%" valign="top">
+      <h4>04 · <a href="https://github.com/cypher-stark/cypher-stark.github.io#how-this-portfolio-repo-works-step-by-step">StarrK Portfolio</a> (Zero-Build GitHub Pages)</h4>
+      <sub>
+        <b>Step 1:</b> Single self-contained <code>index.html</code> holds dark theme CSS variables, project cards &amp; install widgets.<br/>
+        <b>Step 2:</b> Inline vanilla JS handles <code>macOS/Linux</code> vs <code>Windows</code> command tabs + 1-click clipboard copy.<br/>
+        <b>Step 3:</b> Every push to <code>main</code> triggers automatic <code>pages-build-deployment</code> to serve <a href="https://cypher-stark.github.io/">cypher-stark.github.io</a>.<br/><br/>
+        <a href="https://github.com/cypher-stark/cypher-stark.github.io#how-this-portfolio-repo-works-step-by-step">Read Full Step-by-Step →</a>
+      </sub>
     </td>
   </tr>
 </table>
@@ -107,7 +167,7 @@
 
 <div align="center">
   <a href="https://cypher-stark.github.io/campuskit/">
-    <img src="./assets/projects-showcase.svg" width="100%" alt="CampusKit Launch Spotlight — Open Live App"/>
+    <img src="./assets/projects-showcase.svg" width="100%" alt="CampusKit &amp; JARVIS Spotlight — Open Live App"/>
   </a>
   <br/><br/>
   <a href="https://cypher-stark.github.io/campuskit/">
@@ -116,8 +176,8 @@
   <a href="https://cypher-stark.github.io/campuskit/#problem-window">
     <img src="https://img.shields.io/badge/PROBLEM_DROP_WINDOW-38bdf8?style=for-the-badge&logo=target&logoColor=0d1117" alt="First-Page Problem Window"/>
   </a>
-  <a href="https://github.com/cypher-stark/campuskit">
-    <img src="https://img.shields.io/badge/ENTER_CAMPUSKIT_REPO-111827?style=for-the-badge&logo=github&logoColor=ff8a3d" alt="Enter CampusKit Repo"/>
+  <a href="https://github.com/cypher-stark/campuskit#how-campuskit-works-step-by-step">
+    <img src="https://img.shields.io/badge/STEP_BY_STEP_GUIDE-111827?style=for-the-badge&logo=readthedocs&logoColor=ff8a3d" alt="Step by Step Guide"/>
   </a>
   <a href="https://cypher-stark.github.io/campuskit/CampusKit-Blueprint.pdf">
     <img src="https://img.shields.io/badge/BLUEPRINT_PDF-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=38bdf8" alt="Blueprint PDF"/>
@@ -168,11 +228,14 @@
   <a href="https://github.com/cypher-stark/jarvis-assistant">
     <img src="https://img.shields.io/badge/ENTER_JARVIS_REPO-ff7b29?style=for-the-badge&logo=github&logoColor=0d1117" alt="Enter JARVIS repo"/>
   </a>
+  <a href="https://github.com/cypher-stark/jarvis-assistant#how-jarvis-works-step-by-step">
+    <img src="https://img.shields.io/badge/HOW_JARVIS_WORKS-111827?style=for-the-badge&logo=readthedocs&logoColor=38bdf8" alt="How JARVIS works"/>
+  </a>
   <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start-windows--macos--linux">
     <img src="https://img.shields.io/badge/QUICK_START-111827?style=for-the-badge&logo=terminal&logoColor=ff8a3d" alt="Quick start"/>
   </a>
   <a href="https://github.com/cypher-stark/jarvis-assistant/tree/main/android">
-    <img src="https://img.shields.io/badge/NATIVE_ANDROID-KOTLIN_%2B_COMPOSE-111827?style=for-the-badge&logo=android&logoColor=ff8a3d" alt="Native Android app"/>
+    <img src="https://img.shields.io/badge/NATIVE_ANDROID-KOTLIN_%2B_COMPOSE-111827?style=for-the-badge&logo=android&logoColor=4ade80" alt="Native Android app"/>
   </a>
   <a href="https://github.com/cypher-stark/jarvis-assistant/actions/workflows/ci.yml">
     <img src="https://img.shields.io/badge/CI_MATRIX-WIN%20·%20MAC%20·%20LINUX-111827?style=for-the-badge&logo=githubactions&logoColor=4ade80" alt="JARVIS CI"/>
@@ -215,7 +278,7 @@
       Cross-platform Student Super-Repo: First-Page Problem Drop Window, Offline PDF &lt;250KB Studio, VivaGrill, CGPA-ROI, InternShield, CLI &amp; 5 Agent Skills.
       <br/><br/>
       <sub><code>Python</code> <code>Vanilla JS</code> <code>Agent Skills</code> <code>PWA</code></sub><br/><br/>
-      <a href="https://cypher-stark.github.io/campuskit/">Live App →</a> · <a href="https://github.com/cypher-stark/campuskit">Source</a> · <a href="https://cypher-stark.github.io/campuskit/CampusKit-Blueprint.pdf">Blueprint</a> · <a href="https://github.com/cypher-stark/campuskit/actions/workflows/ci.yml">CI</a>
+      <a href="https://cypher-stark.github.io/campuskit/">Live App →</a> · <a href="https://github.com/cypher-stark/campuskit#how-campuskit-works-step-by-step">Step-by-Step</a> · <a href="https://cypher-stark.github.io/campuskit/CampusKit-Blueprint.pdf">Blueprint</a> · <a href="https://github.com/cypher-stark/campuskit/actions/workflows/ci.yml">CI</a>
     </td>
     <td width="50%" valign="top">
       <sub><b>02 // FLAGSHIP</b></sub><br/>
@@ -223,17 +286,17 @@
       Real-time voice AI assistant for Windows/macOS/Linux. HUD, 3D orb, memory, plugins, security guardrails, plus native Kotlin Android client.
       <br/><br/>
       <sub><code>Python</code> <code>PyQt6</code> <code>FastAPI</code> <code>Kotlin</code></sub><br/><br/>
-      <a href="https://github.com/cypher-stark/jarvis-assistant">Source →</a> · <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start-windows--macos--linux">Quick Start</a> · <a href="https://github.com/cypher-stark/jarvis-assistant/actions/workflows/ci.yml">CI</a>
+      <a href="https://github.com/cypher-stark/jarvis-assistant">Source →</a> · <a href="https://github.com/cypher-stark/jarvis-assistant#how-jarvis-works-step-by-step">Step-by-Step</a> · <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start-windows--macos--linux">Quick Start</a> · <a href="https://github.com/cypher-stark/jarvis-assistant/actions/workflows/ci.yml">CI</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <sub><b>03 // RELEASED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/flashcard-study-app">Flashcard Study App</a></h3>
-      Zero-dependency spaced-repetition desktop/CLI app with SQLite, tests, and cross-platform CI.
+      Zero-dependency spaced-repetition desktop/CLI app with SQLite, Leitner 5-box scheduling, tests, and cross-platform CI.
       <br/><br/>
       <sub><code>Python</code> <code>SQLite</code> <code>CI/CD</code></sub><br/><br/>
-      <a href="https://cypher-stark.github.io/flashcard-study-app/">Live Demo →</a> · <a href="https://github.com/cypher-stark/flashcard-study-app">Source</a> · <a href="https://github.com/cypher-stark/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf">PDF Guide</a>
+      <a href="https://cypher-stark.github.io/flashcard-study-app/">Live Demo →</a> · <a href="https://github.com/cypher-stark/flashcard-study-app#how-flashcard-study-app-works-step-by-step">Step-by-Step</a> · <a href="https://github.com/cypher-stark/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf">PDF Guide</a>
     </td>
     <td width="50%" valign="top">
       <sub><b>04 // LIVE</b></sub><br/>
@@ -241,7 +304,7 @@
       My personal portfolio site — responsive dark UI deployed on GitHub Pages.
       <br/><br/>
       <sub><code>HTML5</code> <code>CSS3</code> <code>JS</code></sub><br/><br/>
-      <a href="https://cypher-stark.github.io/">Visit Site →</a> · <a href="https://github.com/cypher-stark/cypher-stark.github.io">Source</a>
+      <a href="https://cypher-stark.github.io/">Visit Site →</a> · <a href="https://github.com/cypher-stark/cypher-stark.github.io#how-this-portfolio-repo-works-step-by-step">Step-by-Step</a> · <a href="https://github.com/cypher-stark/cypher-stark.github.io">Source</a>
     </td>
   </tr>
 </table>
@@ -260,7 +323,7 @@ git clone https://github.com/cypher-stark/campuskit.git && cd campuskit
 ```bash
 # 2. JARVIS — Cross-platform voice AI assistant
 git clone https://github.com/cypher-stark/jarvis-assistant.git && cd jarvis-assistant
-pip install -r requirements.txt
+python setup.py
 ./start-jarvis.sh                   # macOS: ./start-jarvis.command | Windows: start-jarvis.bat
 ```
 
@@ -293,7 +356,7 @@ RULES I CODE BY
 
 <div align="center">
   <a href="https://github.com/cypher-stark?tab=repositories">
-    <img src="./assets/stack-bento.svg" width="100%" alt="Using now, learning next, tools and operating systems"/>
+    <img src="./assets/stack-bento.svg" width="100%" alt="Core Languages, Frameworks &amp; Grind, Ops Security and OS"/>
   </a>
 </div>
 

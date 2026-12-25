@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" role="img" aria-label="Flagship Launch Spotlight — CampusKit Student Super-Repo">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 148" width="900" height="148" role="img" aria-label="Dual Flagship Spotlight — CampusKit &amp; JARVIS">
   <defs>
     <linearGradient id="spBg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090c10"/>
-      <stop offset="55%" stop-color="#0e141f"/>
-      <stop offset="100%" stop-color="#19100a"/>
+      <stop offset="0%" stop-color="#070a10"/>
+      <stop offset="55%" stop-color="#0d1421"/>
+      <stop offset="100%" stop-color="#191009"/>
     </linearGradient>
     <linearGradient id="spSweep" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#ff7b29" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff7b29" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ff7b29" stop-opacity="0"/>
     </linearGradient>
     <clipPath id="spClip"><rect width="900" height="148" rx="12"/></clipPath>
   </defs>
@@ -16,27 +16,25 @@
   <g clip-path="url(#spClip)">
     <rect width="900" height="148" fill="url(#spBg)"/>
     <rect x="-240" y="0" width="240" height="148" fill="url(#spSweep)">
-      <animate attributeName="x" values="-240;900;900" dur="5.8s" repeatCount="indefinite"/>
+      <animate attributeName="x" values="-240;900;900" dur="5.2s" repeatCount="indefinite"/>
     </rect>
     <rect x="0" y="0" width="4" height="148" fill="#ff7b29"/>
 
-    <!-- Left Spotlight Info -->
-    <g transform="translate(26, 30)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <g transform="translate(26, 28)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
       <circle cx="5" cy="-3" r="4" fill="#4ade80">
-        <animate attributeName="opacity" values="1;0.25;1" dur="1.7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
       </circle>
-      <text x="16" y="0" fill="#4ade80" font-size="10" font-weight="700" letter-spacing="1.6">LATEST FLAGSHIP LAUNCH · LIVE ON GITHUB PAGES</text>
-      <text x="0" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="900" letter-spacing="-0.8">CampusKit<tspan fill="#ff7b29">.</tspan> <tspan fill="#94a3b8" font-size="15" font-weight="500">— Cross-Platform Student Super-Repo</tspan></text>
-      <text x="0" y="60" fill="#cbd5e1" font-size="11.5">First-Page Problem Window  ·  Offline PDF &lt;250KB Studio  ·  VivaGrill  ·  CGPA-ROI  ·  InternShield</text>
-      <text x="0" y="88" fill="#ffad70" font-size="11" font-weight="700">$ ./bin/campuskit serve --port 8765   # Win · macOS · Linux · Mobile PWA · 5 Agent Skills</text>
+      <text x="16" y="0" fill="#4ade80" font-size="10" font-weight="700" letter-spacing="1.6">ACTIVE BUILDS · LIVE WEB PWA + DESKTOP + ANDROID</text>
+      <text x="0" y="34" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="900" letter-spacing="-0.8">CampusKit<tspan fill="#ff7b29">.</tspan> <tspan fill="#475569">+</tspan> JARVIS<tspan fill="#38bdf8">.</tspan></text>
+      <text x="0" y="60" fill="#cbd5e1" font-size="11.5">Offline PDF &lt;250KB · Problem Window · VivaGrill   ||   Gemini Live · PyQt6 HUD · Kotlin Android</text>
+      <text x="0" y="90" fill="#ffad70" font-size="11" font-weight="700">Click banner to open CampusKit Live PWA — or inspect any repo Step-by-Step guide below</text>
     </g>
 
-    <!-- Right Animated Pulse Stat Pill -->
-    <g transform="translate(718, 28)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-      <rect width="156" height="92" rx="10" fill="#0d1117" stroke="#ff7b29" stroke-opacity="0.55"/>
-      <text x="78" y="25" text-anchor="middle" fill="#ffad70" font-size="9.5" font-weight="700" letter-spacing="1.2">ZERO-CLOUD SUITE</text>
-      <text x="78" y="54" text-anchor="middle" fill="#f8fafc" font-size="22" font-weight="800">3<tspan fill="#38bdf8">×</tspan>5</text>
-      <text x="78" y="74" text-anchor="middle" fill="#8b949e" font-size="9">Surfaces × Core Tools</text>
+    <g transform="translate(716, 26)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+      <rect width="160" height="96" rx="10" fill="#0d1117" stroke="#38bdf8" stroke-opacity="0.55"/>
+      <text x="80" y="25" text-anchor="middle" fill="#7dd3fc" font-size="9.5" font-weight="700" letter-spacing="1.2">SHIPPED ECOSYSTEM</text>
+      <text x="80" y="57" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="900">4 <tspan fill="#4ade80">REPOS</tspan></text>
+      <text x="80" y="79" text-anchor="middle" fill="#94a3b8" font-size="9">Step-by-Step Docs + CI</text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="899" height="147" rx="12" fill="none" stroke="#263244"/>
