@@ -103,6 +103,9 @@ RULES I CODE BY
   <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start">
     <img src="https://img.shields.io/badge/QUICK_START-111827?style=for-the-badge&logo=terminal&logoColor=ff8a3d" alt="Quick start"/>
   </a>
+  <a href="https://github.com/cypher-stark/jarvis-assistant/tree/main/android">
+    <img src="https://img.shields.io/badge/NATIVE_ANDROID-KOTLIN_%2B_COMPOSE-111827?style=for-the-badge&logo=android&logoColor=ff8a3d" alt="Native Android app"/>
+  </a>
 </div>
 
 <br/>
@@ -117,7 +120,8 @@ RULES I CODE BY
       • Local speech mode (Whisper + Piper)<br/>
       • Native Qt HUD + 3D orb interface<br/>
       • Plugins, memory, routines, tasks<br/>
-      • Desktop/system control + secure dashboard
+      • Desktop/system control + secure dashboard<br/>
+      • No-pairing personal server + native Kotlin/Compose Android app (Retrofit, voice, optional Firestore sync)
     </td>
     <td width="50%" valign="top">
       <h3>Why it hits different</h3>
