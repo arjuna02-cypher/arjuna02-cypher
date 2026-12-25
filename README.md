@@ -12,11 +12,9 @@
   <a href="https://cypher-stark.github.io/flashcard-study-app/"><img src="https://img.shields.io/badge/Flashcards%20Demo-0d1117?style=flat-square&logo=sqlite&logoColor=ff8a3d" alt="Flashcards Demo"/></a>
 </p>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+Mallikarjuna+%E2%80%94+aka+StarrK+%F0%9F%91%8B;Building+JARVIS+%E2%80%94+a+real-time+voice+AI+assistant;CSE+Student+%7C+C%2B%2B+mode+ON+%7C+DSA+loading...;Thoda+code%2C+thoda+chaos%2C+bahut+saara+seekhna+%F0%9F%9A%80;Build+it+simple.+Make+it+real.+Ship+it." alt="Typing intro" />
+
 <br/>
-
-<sub><i>"Build it simple. Make it real. Ship it."</i></sub>
-
-<br/><br/>
 
 <!-- Bento Row: Animated Terminal + Live Learning Roadmap -->
 <table>
@@ -36,12 +34,37 @@
 
 ### About
 
-Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) student** who likes building things that actually work, not just things that look good in screenshots.
+Hi, I'm **Mallikarjuna Verma** (aka **StarrK**) — a **Computer Science &amp; Engineering (CSE) student** who likes building things that actually work, not just things that look good in screenshots.
 
 - **Currently locked in on:** **C++** — problem solving, pointers, STL, and the fundamentals that make everything else easier
 - **Next on the grind:** **DSA**, deeper **Python**, **NumPy**, **PyCharm** workflows, and **Rust**
 - **Latest drop:** <a href="https://github.com/cypher-stark/jarvis-assistant"><b>JARVIS</b></a> — my real-time voice AI assistant for macOS/Windows/Linux (Gemini Live, Qt HUD, 3D orb, plugins, memory, system control)
 - **I enjoy building:** local-first desktop tools, study apps, and multi-device experiments that feel fast and personal
+- **Current vibe:** code likho, break karo, fix karo, phir better version ship karo. Repeat. ⚡
+
+<br/>
+
+### Live Status
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <sub><b>🟠 NOW BUILDING</b></sub><br/><br/>
+      <b>JARVIS</b><br/>
+      <sub>Making my laptop feel like a voice-controlled AI workstation — HUD, memory, plugins, real actions.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>📚 NOW LEARNING</b></sub><br/><br/>
+      <b>C++ + DSA</b><br/>
+      <sub>Strong fundamentals first. Speed, logic, and clean problem-solving next.</sub>
+    </td>
+    <td width="34%" valign="top">
+      <sub><b>🎧 MODE</b></sub><br/><br/>
+      <b>Build / Learn / Ship</b><br/>
+      <sub>Late-night coding energy, chai-level focus, and one more commit before sleep.</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -52,12 +75,12 @@ Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) 
     <td width="33%" valign="top">
       <sub><b>⚡ CURRENT BUILD</b></sub><br/><br/>
       <b>JARVIS</b><br/>
-      <sub>Turning a laptop into a voice-controlled AI workstation — with a HUD, memory, plugins, and real system actions.</sub>
+      <sub>Real-time voice AI assistant with a living HUD, 3D orb, memory, and system control.</sub>
     </td>
     <td width="33%" valign="top">
       <sub><b>🎯 CURRENT FOCUS</b></sub><br/><br/>
       <b>C++ + DSA Foundations</b><br/>
-      <sub>Sharpening core logic, problem-solving speed, and the habits that make a strong engineer.</sub>
+      <sub>Sharpening core logic and the habits that make a strong engineer.</sub>
     </td>
     <td width="34%" valign="top">
       <sub><b>🚀 2026 MISSION</b></sub><br/><br/>
@@ -149,7 +172,8 @@ cd starrk-assistant && ./run-hub.sh   # Windows: run-hub.bat
 <br/>
 
 <div align="center">
-  <sub><b>Always building. Always learning. One commit at a time.</b></sub>
+  <sub><b>Always building. Always learning. One commit at a time.</b></sub><br/>
+  <sub><i>Code likho. Break karo. Fix karo. Ship karo.</i> ⚡</sub>
 </div>
 
 <div align="center">
