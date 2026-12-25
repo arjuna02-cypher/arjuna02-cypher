@@ -149,22 +149,22 @@ Hi, I'm **Mallikarjuna Verma** (aka **StarrK**) — a **Computer Science &amp; E
     </td>
     <td width="33%" valign="top">
       <br/>
-      <sub><b>02 &nbsp;·&nbsp; ACTIVE</b></sub><br/>
-      <h3><a href="https://github.com/cypher-stark/starrk-assistant">StarrK Assistant</a></h3>
-      Local-first voice &amp; multi-device assistant: HMAC-signed allowlists, floating HUD, keyless live search, and Tailscale-ready PWA.
-      <br/><br/>
-      <sub><code>Python</code> &nbsp; <code>Swift</code> &nbsp; <code>Ollama</code></sub><br/><br/>
-      <a href="https://github.com/cypher-stark/starrk-assistant">Source →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/starrk-assistant/blob/main/docs/ARCHITECTURE.md">Architecture</a>
-      <br/><br/>
-    </td>
-    <td width="34%" valign="top">
-      <br/>
-      <sub><b>03 &nbsp;·&nbsp; RELEASED</b></sub><br/>
+      <sub><b>02 &nbsp;·&nbsp; RELEASED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/flashcard-study-app">Flashcard Study App</a></h3>
       Zero-dependency desktop + CLI spaced-repetition app backed by SQLite, 17 automated tests, and macOS/Windows/Linux CI.
       <br/><br/>
       <sub><code>Python</code> &nbsp; <code>SQLite</code> &nbsp; <code>CI/CD</code></sub><br/><br/>
       <a href="https://cypher-stark.github.io/flashcard-study-app/">Demo →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/flashcard-study-app">Source</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf">PDF</a>
+      <br/><br/>
+    </td>
+    <td width="34%" valign="top">
+      <br/>
+      <sub><b>03 &nbsp;·&nbsp; LIVE</b></sub><br/>
+      <h3><a href="https://cypher-stark.github.io/">StarrK Portfolio</a></h3>
+      My personal portfolio — clean, fast, and built to showcase projects, experiments, and the journey in public.
+      <br/><br/>
+      <sub><code>HTML</code> &nbsp; <code>CSS</code> &nbsp; <code>JavaScript</code></sub><br/><br/>
+      <a href="https://cypher-stark.github.io/">Visit →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/cypher-stark.github.io">Source</a>
       <br/><br/>
     </td>
   </tr>
@@ -184,9 +184,6 @@ cd jarvis-assistant && pip install -r requirements.txt && python main.py
 git clone https://github.com/cypher-stark/flashcard-study-app.git
 cd flashcard-study-app && ./run.sh    # Windows: run.bat
 
-# StarrK Assistant — local Hub + paired Agent
-git clone https://github.com/cypher-stark/starrk-assistant.git
-cd starrk-assistant && ./run-hub.sh   # Windows: run-hub.bat
 ```
 
 </details>
