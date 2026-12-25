@@ -14,6 +14,10 @@
 
 <br/>
 
+<sub><i>"Build it simple. Make it real. Ship it."</i></sub>
+
+<br/><br/>
+
 <!-- Bento Row: Animated Terminal + Live Learning Roadmap -->
 <table>
   <tr>
@@ -32,12 +36,36 @@
 
 ### About
 
-Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) student** building practical, local-first software and learning the fundamentals the hard way.
+Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) student** who likes building things that actually work, not just things that look good in screenshots.
 
-- **Currently focused on:** **C++** (problem solving, pointers, STL, core CS fundamentals)
-- **Up next:** **DSA**, deeper **Python**, **NumPy**, **PyCharm** workflows, and **Rust**
-- **Building right now:** **JARVIS** — a real-time voice AI assistant for macOS/Windows/Linux (Gemini Live, Qt HUD, 3D orb, plugins, memory, system control)
-- **Also into:** local-first desktop utilities, study tools, and multi-device experiments
+- **Currently locked in on:** **C++** — problem solving, pointers, STL, and the fundamentals that make everything else easier
+- **Next on the grind:** **DSA**, deeper **Python**, **NumPy**, **PyCharm** workflows, and **Rust**
+- **Latest drop:** <a href="https://github.com/cypher-stark/jarvis-assistant"><b>JARVIS</b></a> — my real-time voice AI assistant for macOS/Windows/Linux (Gemini Live, Qt HUD, 3D orb, plugins, memory, system control)
+- **I enjoy building:** local-first desktop tools, study apps, and multi-device experiments that feel fast and personal
+
+<br/>
+
+### Mission Control
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <sub><b>⚡ CURRENT BUILD</b></sub><br/><br/>
+      <b>JARVIS</b><br/>
+      <sub>Turning a laptop into a voice-controlled AI workstation — with a HUD, memory, plugins, and real system actions.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub><b>🎯 CURRENT FOCUS</b></sub><br/><br/>
+      <b>C++ + DSA Foundations</b><br/>
+      <sub>Sharpening core logic, problem-solving speed, and the habits that make a strong engineer.</sub>
+    </td>
+    <td width="34%" valign="top">
+      <sub><b>🚀 2026 MISSION</b></sub><br/><br/>
+      <b>Build. Learn. Ship.</b><br/>
+      <sub>More real projects, cleaner code, stronger fundamentals, and public proof of work.</sub>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -47,7 +75,7 @@ Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) 
   <tr>
     <td width="33%" valign="top">
       <br/>
-      <sub><b>01 &nbsp;·&nbsp; NEW</b></sub><br/>
+      <sub><b>01 &nbsp;·&nbsp; FEATURED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/jarvis-assistant">JARVIS</a></h3>
       Real-time voice AI assistant that hears, speaks, sees, and controls your computer. Gemini Live + local Whisper/Piper, native Qt HUD with 3D orb, plugins, memory, and secure dashboard.
       <br/><br/>
@@ -116,6 +144,12 @@ cd starrk-assistant && ./run-hub.sh   # Windows: run-hub.bat
   <img height="154" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cypher-stark&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff8a3d&text_color=c9d1d9" alt="Top languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com/?user=cypher-stark&hide_border=true&background=0d1117&ring=ff7b29&fire=ff8a3d&currStreakNum=f8fafc&sideNums=ffb066&currStreakLabel=ff8a3d&sideLabels=8b949e&dates=6e7681" alt="Contribution streak"/>
+</div>
+
+<br/>
+
+<div align="center">
+  <sub><b>Always building. Always learning. One commit at a time.</b></sub>
 </div>
 
 <div align="center">
