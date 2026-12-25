@@ -8,7 +8,7 @@
   <a href="https://cypher-stark.github.io/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=googlechrome&logoColor=ff8a3d" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/mallikarjuna-verma-78a7a5425/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=ff8a3d" alt="LinkedIn"/></a>
   <a href="https://github.com/cypher-stark?tab=repositories"><img src="https://img.shields.io/badge/Repositories-0d1117?style=flat-square&logo=github&logoColor=ff8a3d" alt="Repositories"/></a>
-  <a href="https://github.com/cypher-stark/starrk-assistant"><img src="https://img.shields.io/badge/StarrK%20Assistant-0d1117?style=flat-square&logo=python&logoColor=ff8a3d" alt="StarrK Assistant"/></a>
+  <a href="https://github.com/cypher-stark/jarvis-assistant"><img src="https://img.shields.io/badge/JARVIS-0d1117?style=flat-square&logo=probot&logoColor=ff8a3d" alt="JARVIS"/></a>
   <a href="https://cypher-stark.github.io/flashcard-study-app/"><img src="https://img.shields.io/badge/Flashcards%20Demo-0d1117?style=flat-square&logo=sqlite&logoColor=ff8a3d" alt="Flashcards Demo"/></a>
 </p>
 
@@ -32,11 +32,12 @@
 
 ### About
 
-Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) student** focused on building strong fundamentals while shipping practical, cross-platform projects.
+Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) student** building practical, local-first software and learning the fundamentals the hard way.
 
-- **Currently focused on:** **C++** (core problem solving, functions, pointers, STL foundations)
-- **Up next on my list:** **DSA**, deeper **Python**, **NumPy**, **PyCharm** workflows, and **Rust**
-- **Building in public:** local-first desktop utilities, study tools, and multi-device AI experiments for **macOS** &amp; **Windows**
+- **Currently focused on:** **C++** (problem solving, pointers, STL, core CS fundamentals)
+- **Up next:** **DSA**, deeper **Python**, **NumPy**, **PyCharm** workflows, and **Rust**
+- **Building right now:** **JARVIS** — a real-time voice AI assistant for macOS/Windows/Linux (Gemini Live, Qt HUD, 3D orb, plugins, memory, system control)
+- **Also into:** local-first desktop utilities, study tools, and multi-device experiments
 
 <br/>
 
@@ -46,7 +47,17 @@ Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) 
   <tr>
     <td width="33%" valign="top">
       <br/>
-      <sub><b>01 &nbsp;·&nbsp; ACTIVE</b></sub><br/>
+      <sub><b>01 &nbsp;·&nbsp; NEW</b></sub><br/>
+      <h3><a href="https://github.com/cypher-stark/jarvis-assistant">JARVIS</a></h3>
+      Real-time voice AI assistant that hears, speaks, sees, and controls your computer. Gemini Live + local Whisper/Piper, native Qt HUD with 3D orb, plugins, memory, and secure dashboard.
+      <br/><br/>
+      <sub><code>Python</code> &nbsp; <code>PyQt6</code> &nbsp; <code>Gemini Live</code></sub><br/><br/>
+      <a href="https://github.com/cypher-stark/jarvis-assistant">Source →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/jarvis-assistant#-quick-start">Quick start</a>
+      <br/><br/>
+    </td>
+    <td width="33%" valign="top">
+      <br/>
+      <sub><b>02 &nbsp;·&nbsp; ACTIVE</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/starrk-assistant">StarrK Assistant</a></h3>
       Local-first voice &amp; multi-device assistant: HMAC-signed allowlists, floating HUD, keyless live search, and Tailscale-ready PWA.
       <br/><br/>
@@ -54,24 +65,14 @@ Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) 
       <a href="https://github.com/cypher-stark/starrk-assistant">Source →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/starrk-assistant/blob/main/docs/ARCHITECTURE.md">Architecture</a>
       <br/><br/>
     </td>
-    <td width="33%" valign="top">
+    <td width="34%" valign="top">
       <br/>
-      <sub><b>02 &nbsp;·&nbsp; RELEASED</b></sub><br/>
+      <sub><b>03 &nbsp;·&nbsp; RELEASED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/flashcard-study-app">Flashcard Study App</a></h3>
       Zero-dependency desktop + CLI spaced-repetition app backed by SQLite, 17 automated tests, and macOS/Windows/Linux CI.
       <br/><br/>
       <sub><code>Python</code> &nbsp; <code>SQLite</code> &nbsp; <code>CI/CD</code></sub><br/><br/>
       <a href="https://cypher-stark.github.io/flashcard-study-app/">Demo →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/flashcard-study-app">Source</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/flashcard-study-app/blob/main/docs/StarrK-Flashcard-Guide.pdf">PDF</a>
-      <br/><br/>
-    </td>
-    <td width="34%" valign="top">
-      <br/>
-      <sub><b>03 &nbsp;·&nbsp; LIVE</b></sub><br/>
-      <h3><a href="https://cypher-stark.github.io/">StarrK Portfolio</a></h3>
-      Single-file, zero-framework portfolio with OS-aware install snippets and instant copy controls, hosted on GitHub Pages.
-      <br/><br/>
-      <sub><code>HTML5</code> &nbsp; <code>CSS3</code> &nbsp; <code>JS</code></sub><br/><br/>
-      <a href="https://cypher-stark.github.io/">Visit →</a> &nbsp;·&nbsp; <a href="https://github.com/cypher-stark/cypher-stark.github.io">Source</a>
       <br/><br/>
     </td>
   </tr>
@@ -83,6 +84,10 @@ Hi, I'm **Mallikarjuna Verma** — a **Computer Science &amp; Engineering (CSE) 
 <br/>
 
 ```bash
+# JARVIS — real-time voice AI assistant
+git clone https://github.com/cypher-stark/jarvis-assistant.git
+cd jarvis-assistant && pip install -r requirements.txt && python main.py
+
 # Flashcard Study App — zero dependencies
 git clone https://github.com/cypher-stark/flashcard-study-app.git
 cd flashcard-study-app && ./run.sh    # Windows: run.bat
