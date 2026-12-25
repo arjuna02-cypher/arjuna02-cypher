@@ -9,9 +9,10 @@
   <a href="https://www.linkedin.com/in/mallikarjuna-verma-78a7a5425/"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff8a3d" alt="LinkedIn"/></a>
   <a href="https://github.com/cypher-stark?tab=repositories"><img src="https://img.shields.io/badge/REPOS-0d1117?style=for-the-badge&logo=github&logoColor=ff8a3d" alt="Repositories"/></a>
   <a href="https://github.com/cypher-stark/jarvis-assistant"><img src="https://img.shields.io/badge/JARVIS-ff7b29?style=for-the-badge&logo=probot&logoColor=0d1117" alt="JARVIS"/></a>
+  <a href="https://cypher-stark.github.io/campuskit/"><img src="https://img.shields.io/badge/CAMPUSKIT%20LIVE-38bdf8?style=for-the-badge&logo=gnubash&logoColor=0d1117" alt="CampusKit Live"/></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=700&color=FF7B29&center=true&vCenter=true&width=920&lines=STARRK+MODE+%3A+ON;BUILDING+JARVIS+%E2%80%94+REAL-TIME+VOICE+AI+ASSISTANT;C%2B%2B+GRIND+ACTIVE+%7C+DSA+NEXT+%7C+RUST+LOCKED;NO+EXCUSES.+JUST+COMMITS.;BUILD.+BREAK.+FIX.+SHIP.+REPEAT." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2200&pause=700&color=FF7B29&center=true&vCenter=true&width=920&lines=STARRK+MODE+%3A+ON;BUILDING+JARVIS+%E2%80%94+REAL-TIME+VOICE+AI+ASSISTANT;SHIPPING+CAMPUSKIT+%E2%80%94+SKILLS+%2B+CLI+%2B+PDF+STUDIO;C%2B%2B+GRIND+ACTIVE+%7C+DSA+NEXT+%7C+RUST+LOCKED;NO+EXCUSES.+JUST+COMMITS.;BUILD.+BREAK.+FIX.+SHIP.+REPEAT." alt="Typing intro" />
 
 <br/>
 
@@ -135,28 +136,58 @@ RULES I CODE BY
 
 <br/>
 
+## ⚡ Latest Launch — CampusKit (Student Super-Repo)
+
+<div align="center">
+  <a href="https://cypher-stark.github.io/campuskit/">
+    <img src="./assets/projects-showcase.svg" width="100%" alt="CampusKit Launch Spotlight"/>
+  </a>
+  <br/><br/>
+  <a href="https://cypher-stark.github.io/campuskit/">
+    <img src="https://img.shields.io/badge/LAUNCH_LIVE_WEB_APP-ff7b29?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Launch Live Web App"/>
+  </a>
+  <a href="https://github.com/cypher-stark/campuskit">
+    <img src="https://img.shields.io/badge/ENTER_CAMPUSKIT_REPO-111827?style=for-the-badge&logo=github&logoColor=ff8a3d" alt="Enter CampusKit Repo"/>
+  </a>
+  <a href="https://github.com/cypher-stark/campuskit/blob/main/docs/CampusKit-Blueprint.pdf">
+    <img src="https://img.shields.io/badge/BLUEPRINT_PDF-111827?style=for-the-badge&logo=adobeacrobatreader&logoColor=38bdf8" alt="Blueprint PDF"/>
+  </a>
+</div>
+
+<br/>
+
 ## 📦 Projects
 
 <table width="100%">
   <tr>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <sub><b>01 // FEATURED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/jarvis-assistant">JARVIS</a></h3>
-      Real-time voice AI assistant for macOS/Windows/Linux. HUD, orb, memory, plugins, system control.
+      Real-time voice AI assistant for macOS/Windows/Linux. HUD, orb, memory, plugins, system control, plus native Android client.
       <br/><br/>
-      <sub><code>Python</code> <code>PyQt6</code> <code>Gemini</code></sub><br/><br/>
+      <sub><code>Python</code> <code>PyQt6</code> <code>Gemini</code> <code>Kotlin</code></sub><br/><br/>
       <a href="https://github.com/cypher-stark/jarvis-assistant">Source →</a>
     </td>
-    <td width="33%" valign="top">
-      <sub><b>02 // RELEASED</b></sub><br/>
+    <td width="50%" valign="top">
+      <sub><b>02 // NEW · LIVE</b></sub><br/>
+      <h3><a href="https://github.com/cypher-stark/campuskit">CampusKit</a></h3>
+      Cross-platform Student Super-Repo: First-Page Problem Drop Window, Offline PDF &lt;250KB Studio, VivaGrill, CGPA-ROI, InternShield, CLI &amp; 5 Agent Skills.
+      <br/><br/>
+      <sub><code>Python</code> <code>Vanilla JS</code> <code>Agent Skills</code> <code>PWA</code></sub><br/><br/>
+      <a href="https://cypher-stark.github.io/campuskit/">Live App →</a> · <a href="https://github.com/cypher-stark/campuskit">Source</a> · <a href="https://github.com/cypher-stark/campuskit/blob/main/docs/CampusKit-Blueprint.pdf">Blueprint PDF</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>03 // RELEASED</b></sub><br/>
       <h3><a href="https://github.com/cypher-stark/flashcard-study-app">Flashcard Study App</a></h3>
       Zero-dependency spaced-repetition desktop/CLI app with SQLite, tests, and CI.
       <br/><br/>
       <sub><code>Python</code> <code>SQLite</code> <code>CI/CD</code></sub><br/><br/>
       <a href="https://cypher-stark.github.io/flashcard-study-app/">Demo →</a> · <a href="https://github.com/cypher-stark/flashcard-study-app">Source</a>
     </td>
-    <td width="34%" valign="top">
-      <sub><b>03 // LIVE</b></sub><br/>
+    <td width="50%" valign="top">
+      <sub><b>04 // LIVE</b></sub><br/>
       <h3><a href="https://cypher-stark.github.io/">StarrK Portfolio</a></h3>
       My personal portfolio — clean, fast, and built to show the work.
       <br/><br/>
@@ -170,6 +201,13 @@ RULES I CODE BY
 <summary><b>⚙️ Quick Start / Run Locally</b></summary>
 
 <br/>
+
+```bash
+# CampusKit — Skills + CLI + Offline PDF Studio + First-Page Problem Window
+git clone https://github.com/cypher-stark/campuskit.git
+cd campuskit
+./bin/campuskit serve --port 8765   # Windows: bin\campuskit.bat serve
+```
 
 ```bash
 # JARVIS — real-time voice AI assistant
