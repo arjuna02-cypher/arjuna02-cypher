@@ -41,11 +41,11 @@
     <text x="0" y="0" class="line d1"><tspan fill="#ff8a3d" font-weight="700">mallikarjuna</tspan><tspan fill="#6e7681">@</tspan><tspan fill="#f8fafc" font-weight="700">command-center</tspan></text>
     <line x1="0" y1="8" x2="310" y2="8" stroke="#2a3442" class="line d1"/>
 
-    <text x="0" y="28" class="line d2"><tspan fill="#ffad70" font-weight="700">Role     </tspan><tspan fill="#d7dde5">CSE Student · Builder</tspan></text>
-    <text x="0" y="48" class="line d3"><tspan fill="#ffad70" font-weight="700">Building </tspan><tspan fill="#d7dde5">JARVIS · CampusKit (Skills+CLI)</tspan></text>
+    <text x="0" y="28" class="line d2"><tspan fill="#ffad70" font-weight="700">Role     </tspan><tspan fill="#d7dde5">CSE Student · Systems Builder</tspan></text>
+    <text x="0" y="48" class="line d3"><tspan fill="#ffad70" font-weight="700">Shipping </tspan><tspan fill="#d7dde5">CampusKit + JARVIS (Cross-OS)</tspan></text>
     <text x="0" y="68" class="line d4"><tspan fill="#ffad70" font-weight="700">Focus    </tspan><tspan fill="#d7dde5">C++ fundamentals → DSA grind</tspan></text>
     <text x="0" y="88" class="line d5"><tspan fill="#ffad70" font-weight="700">Next     </tspan><tspan fill="#d7dde5">Python · NumPy · Rust</tspan></text>
-    <text x="0" y="108" class="line d6"><tspan fill="#ffad70" font-weight="700">Style    </tspan><tspan fill="#d7dde5">Local-first · practical · fast</tspan></text>
+    <text x="0" y="108" class="line d6"><tspan fill="#ffad70" font-weight="700">Target OS</tspan><tspan fill="#d7dde5">Win · macOS · Linux · Mobile</tspan></text>
     <text x="0" y="128" class="line d7"><tspan fill="#ffad70" font-weight="700">Motto    </tspan><tspan fill="#9aa4b2">Build it real. Ship it loud.</tspan></text>
   </g>
 

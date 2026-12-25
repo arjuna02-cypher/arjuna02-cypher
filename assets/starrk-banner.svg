@@ -56,9 +56,9 @@
       <text x="270" y="53" fill="#475569">//</text>
       <text x="300" y="53" fill="#9aa4b2">CSE STUDENT</text>
       <text x="470" y="53" fill="#475569">//</text>
-      <text x="500" y="53" fill="#9aa4b2">MACOS + WINDOWS</text>
-      <text x="730" y="53" fill="#475569">//</text>
-      <text x="760" y="53" fill="#ff8a3d">JARVIS: ACTIVE</text>
+      <text x="500" y="53" fill="#9aa4b2">WIN · MAC · LINUX · MOBILE</text>
+      <text x="775" y="53" fill="#475569">//</text>
+      <text x="802" y="53" fill="#ff8a3d">ACTIVE BUILDER</text>
     </g>
 
     <!-- left copy -->
@@ -66,7 +66,7 @@
       <text x="52" y="145" fill="#f8fafc" font-size="88" font-weight="800" letter-spacing="-3">STARRK</text>
       <text x="430" y="145" fill="#ff7b29" font-size="88" font-weight="800" letter-spacing="-3">.</text>
       <text x="56" y="186" fill="#d7dde5" font-size="28" font-weight="600">Mallikarjuna Verma</text>
-      <text x="56" y="224" fill="#9aa4b2" font-size="20">Building <tspan fill="#ffad70" font-weight="700">JARVIS</tspan> — real-time voice AI assistant</text>
+      <text x="56" y="224" fill="#9aa4b2" font-size="20">Shipping <tspan fill="#ffad70" font-weight="700">CampusKit</tspan> &amp; <tspan fill="#38bdf8" font-weight="700">JARVIS</tspan> — tools that work everywhere</text>
       <text x="56" y="252" fill="#7d8795" font-size="16">C++ → DSA → Python → Rust  •  No fluff. Just builds.</text>
     </g>
 
