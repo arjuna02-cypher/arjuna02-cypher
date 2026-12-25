@@ -1,104 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="StarrK — CSE Student building JARVIS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="STARRK command center banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#07090d"/>
+      <stop offset="0%" stop-color="#05070a"/>
       <stop offset="45%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#1a100a"/>
+      <stop offset="100%" stop-color="#1a0f08"/>
     </linearGradient>
-    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.40"/>
-      <stop offset="55%" stop-color="#ff5a1f" stop-opacity="0.10"/>
+    <linearGradient id="orange" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff5a1f"/>
+      <stop offset="50%" stop-color="#ff8a3d"/>
+      <stop offset="100%" stop-color="#ffb066"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#ff5a1f" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#ff5a1f" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ff8a3d" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="0.8" fill="#273142" opacity="0.75"/>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1f2a37" stroke-width="1"/>
     </pattern>
-    <clipPath id="clip"><rect width="900" height="220" rx="14"/></clipPath>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" fill-opacity="0.10"/>
+    </pattern>
+    <clipPath id="clip"><rect x="0" y="0" width="1200" height="320" rx="18"/></clipPath>
+    <filter id="softGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <g clip-path="url(#clip)">
-    <rect width="900" height="220" fill="url(#bg)"/>
-    <rect width="900" height="220" fill="url(#dots)"/>
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+    <circle cx="980" cy="160" r="220" fill="url(#glow)"/>
 
-    <rect x="-260" y="0" width="260" height="220" fill="url(#sheen)">
-      <animate attributeName="x" values="-260;980;980" dur="6s" repeatCount="indefinite"/>
-    </rect>
-    <line x1="0" y1="1" x2="900" y2="1" stroke="#ff7b29" stroke-opacity="0.7" stroke-width="1.2"/>
-    <line x1="0" y1="219" x2="900" y2="219" stroke="#ff7b29" stroke-opacity="0.15" stroke-width="1"/>
-
-    <!-- Top status strip -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8">
-      <circle cx="44" cy="34" r="3.5" fill="#ff7b29">
-        <animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/>
-      </circle>
-      <text x="56" y="38" fill="#ffad70">CSE STUDENT</text>
-      <text x="166" y="38" fill="#4b5563">/</text>
-      <text x="182" y="38" fill="#8b949e">CYPHER-STARK</text>
-      <text x="306" y="38" fill="#4b5563">/</text>
-      <text x="322" y="38" fill="#ff8a3d">BUILDING JARVIS</text>
-      <text x="470" y="38" fill="#4b5563">/</text>
-      <text x="486" y="38" fill="#8b949e">SHIP MODE: ON</text>
-    </g>
-
-    <!-- Primary Typography -->
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-      <text x="40" y="112" fill="#f8fafc" font-size="58" font-weight="800" letter-spacing="-2">StarrK<tspan fill="#ff7b29">.</tspan></text>
-      <text x="42" y="142" fill="#d7dde5" font-size="16" font-weight="600">Mallikarjuna Verma  ·  Building JARVIS  ·  C++ → DSA → Rust</text>
-      <text x="42" y="164" fill="#8b949e" font-size="12.5">No fluff. Just builds, commits, and momentum.</text>
-    </g>
-
-    <!-- Terminal command line -->
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-      <text x="42" y="190" fill="#ff8a3d">$</text>
-      <text x="56" y="190" fill="#9aa4b2">./build --project jarvis --mode beast --ship</text>
-      <rect x="366" y="178" width="7" height="14" rx="1" fill="#ff8a3d">
-        <animate attributeName="opacity" values="1;1;0;0;1" dur="1s" repeatCount="indefinite"/>
+    <!-- animated sweep -->
+    <g opacity="0.55">
+      <rect x="-320" y="0" width="280" height="320" fill="url(#orange)" opacity="0.08">
+        <animate attributeName="x" values="-320;1300" dur="4.8s" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <!-- Right-side HUD core -->
-    <g transform="translate(755, 112)">
-      <circle r="122" fill="url(#coreGlow)"/>
-      <circle r="90" fill="none" stroke="#222b38" stroke-width="1"/>
-      <circle r="90" fill="none" stroke="#ff7b29" stroke-opacity="0.30" stroke-width="1.2" stroke-dasharray="2 10"/>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="24s" repeatCount="indefinite"/>
-        <circle r="74" fill="none" stroke="#ff7b29" stroke-width="2.4" stroke-dasharray="58 24 14 24" stroke-linecap="round" stroke-opacity="0.9"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="11s" repeatCount="indefinite"/>
-        <circle r="56" fill="none" stroke="#ffb066" stroke-width="1.8" stroke-dasharray="30 14 8 14" stroke-opacity="0.8"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="7s" repeatCount="indefinite"/>
-        <circle r="40" fill="none" stroke="#ff5a1f" stroke-width="1.2" stroke-dasharray="6 10" stroke-opacity="0.9"/>
-      </g>
-      <line x1="-102" y1="0" x2="-62" y2="0" stroke="#39465a" stroke-width="1"/>
-      <line x1="62" y1="0" x2="102" y2="0" stroke="#39465a" stroke-width="1"/>
-      <line x1="0" y1="-102" x2="0" y2="-62" stroke="#39465a" stroke-width="1"/>
-      <line x1="0" y1="62" x2="0" y2="102" stroke="#39465a" stroke-width="1"/>
-      <polygon points="0,-36 31.2,-18 31.2,18 0,36 -31.2,18 -31.2,-18" fill="none" stroke="#ff8a3d" stroke-opacity="0.7" stroke-width="1.4">
-        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="32s" repeatCount="indefinite"/>
-      </polygon>
-      <circle r="16" fill="#ff7b29" fill-opacity="0.22" stroke="#ffb066" stroke-width="1.6">
-        <animate attributeName="r" values="14;18;14" dur="2.2s" repeatCount="indefinite"/>
+    <!-- top/bottom rails -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#orange)" opacity="0.9"/>
+    <rect x="0" y="317" width="1200" height="3" fill="url(#orange)" opacity="0.25"/>
+
+    <!-- status line -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" letter-spacing="2.5">
+      <circle cx="52" cy="48" r="5" fill="#ff7b29">
+        <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
       </circle>
-      <circle r="5.5" fill="#fff3e6">
-        <animate attributeName="opacity" values="0.75;1;0.75" dur="1.2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="0" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" letter-spacing="2">JARVIS // ONLINE</text>
+      <text x="68" y="53" fill="#ffad70">LIVE BUILD MODE</text>
+      <text x="270" y="53" fill="#475569">//</text>
+      <text x="300" y="53" fill="#9aa4b2">CSE STUDENT</text>
+      <text x="470" y="53" fill="#475569">//</text>
+      <text x="500" y="53" fill="#9aa4b2">MACOS + WINDOWS</text>
+      <text x="730" y="53" fill="#475569">//</text>
+      <text x="760" y="53" fill="#ff8a3d">JARVIS: ACTIVE</text>
     </g>
 
-    <!-- corner ticks -->
-    <path d="M18 18 H48 M18 18 V48" stroke="#ff7b29" stroke-opacity="0.45" fill="none"/>
-    <path d="M882 18 H852 M882 18 V48" stroke="#ff7b29" stroke-opacity="0.45" fill="none"/>
-    <path d="M18 202 H48 M18 202 V172" stroke="#ff7b29" stroke-opacity="0.2" fill="none"/>
-    <path d="M882 202 H852 M882 202 V172" stroke="#ff7b29" stroke-opacity="0.2" fill="none"/>
+    <!-- left copy -->
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+      <text x="52" y="145" fill="#f8fafc" font-size="88" font-weight="800" letter-spacing="-3">STARRK</text>
+      <text x="430" y="145" fill="#ff7b29" font-size="88" font-weight="800" letter-spacing="-3">.</text>
+      <text x="56" y="186" fill="#d7dde5" font-size="28" font-weight="600">Mallikarjuna Verma</text>
+      <text x="56" y="224" fill="#9aa4b2" font-size="20">Building <tspan fill="#ffad70" font-weight="700">JARVIS</tspan> — real-time voice AI assistant</text>
+      <text x="56" y="252" fill="#7d8795" font-size="16">C++ → DSA → Python → Rust  •  No fluff. Just builds.</text>
+    </g>
+
+    <!-- terminal line -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16">
+      <text x="56" y="286" fill="#ff7b29">$</text>
+      <text x="74" y="286" fill="#cbd5e1">git commit -m "build jarvis" &amp;&amp; git push --no-excuses</text>
+      <rect x="552" y="272" width="9" height="18" rx="1" fill="#ff7b29">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- right HUD -->
+    <g transform="translate(955, 165)">
+      <circle r="130" fill="none" stroke="#223044" stroke-width="1"/>
+      <circle r="130" fill="none" stroke="#ff7b29" stroke-opacity="0.25" stroke-width="1.2" stroke-dasharray="2 12"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="22s" repeatCount="indefinite"/>
+        <circle r="108" fill="none" stroke="#ff7b29" stroke-width="4" stroke-dasharray="80 30 18 30" stroke-linecap="round" opacity="0.95" filter="url(#softGlow)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite"/>
+        <circle r="82" fill="none" stroke="#ffb066" stroke-width="2.5" stroke-dasharray="36 18 10 18" opacity="0.85"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="6s" repeatCount="indefinite"/>
+        <circle r="58" fill="none" stroke="#ff5a1f" stroke-width="1.8" stroke-dasharray="8 10" opacity="0.9"/>
+      </g>
+
+      <!-- crosshair -->
+      <line x1="-150" y1="0" x2="-70" y2="0" stroke="#3a475a" stroke-width="1"/>
+      <line x1="70" y1="0" x2="150" y2="0" stroke="#3a475a" stroke-width="1"/>
+      <line x1="0" y1="-150" x2="0" y2="-70" stroke="#3a475a" stroke-width="1"/>
+      <line x1="0" y1="70" x2="0" y2="150" stroke="#3a475a" stroke-width="1"/>
+
+      <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="none" stroke="#ff8a3d" stroke-opacity="0.75" stroke-width="1.8">
+        <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="28s" repeatCount="indefinite"/>
+      </polygon>
+      <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#ff7b29" fill-opacity="0.08" stroke="#ffb066" stroke-opacity="0.7" stroke-width="1.2">
+        <animateTransform attributeName="transform" type="rotate" from="360 0 0" to="0 0 0" dur="14s" repeatCount="indefinite"/>
+      </polygon>
+
+      <circle r="20" fill="#ff7b29" fill-opacity="0.18" stroke="#ffb066" stroke-width="2">
+        <animate attributeName="r" values="18;23;18" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="7" fill="#fff3e6">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="1s" repeatCount="indefinite"/>
+      </circle>
+
+      <text x="0" y="118" text-anchor="middle" fill="#ffad70" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="3">JARVIS // ONLINE</text>
+      <text x="0" y="138" text-anchor="middle" fill="#7d8795" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="2">COMMAND CENTER</text>
+    </g>
+
+    <!-- corner brackets -->
+    <path d="M24 24 H78 M24 24 V78" stroke="#ff7b29" stroke-opacity="0.75" stroke-width="1.5" fill="none"/>
+    <path d="M1176 24 H1122 M1176 24 V78" stroke="#ff7b29" stroke-opacity="0.75" stroke-width="1.5" fill="none"/>
+    <path d="M24 296 H78 M24 296 V242" stroke="#ff7b29" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+    <path d="M1176 296 H1122 M1176 296 V242" stroke="#ff7b29" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+
+    <rect width="1200" height="320" fill="url(#scan)" opacity="0.18"/>
   </g>
-  <rect x="0.5" y="0.5" width="899" height="219" rx="14" fill="none" stroke="#2a3442"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="none" stroke="#2a3442"/>
 </svg>
