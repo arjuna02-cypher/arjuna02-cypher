@@ -12,9 +12,15 @@
   <a href="https://cypher-stark.github.io/flashcard-study-app/"><img src="https://img.shields.io/badge/Flashcards%20Demo-0d1117?style=flat-square&logo=sqlite&logoColor=ff8a3d" alt="Flashcards Demo"/></a>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=780&lines=Hey%2C+I'm+Mallikarjuna+%E2%80%94+aka+StarrK+%F0%9F%91%8B;Building+JARVIS+%E2%80%94+a+real-time+voice+AI+assistant;CSE+Student+%7C+C%2B%2B+mode+ON+%7C+DSA+loading...;Thoda+code%2C+thoda+chaos%2C+bahut+saara+seekhna+%F0%9F%9A%80;Build+it+simple.+Make+it+real.+Ship+it." alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=FF8A3D&center=true&vCenter=true&width=860&lines=Hey%2C+I'm+Mallikarjuna+%E2%80%94+aka+StarrK+%F0%9F%91%8B;CSE+Student+building+real+things+from+scratch;Latest+drop%3A+JARVIS+%E2%80%94+a+real-time+voice+AI+assistant;C%2B%2B+mode+ON+%7C+DSA+loading...+%7C+Rust+on+the+horizon;Thoda+code%2C+thoda+chaos%2C+bahut+saara+seekhna+%F0%9F%9A%80;Build+it+simple.+Make+it+real.+Ship+it." alt="Typing intro" />
 
 <br/>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=cypher-stark&style=flat-square&color=ff7b29&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/cypher-stark?style=flat-square&color=0d1117&labelColor=0d1117&logo=github&logoColor=ff8a3d&label=Followers" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/cypher-stark?style=flat-square&color=0d1117&labelColor=0d1117&logo=github&logoColor=ff8a3d&label=Stars" alt="Stars"/>
+</p>
 
 <!-- Bento Row: Animated Terminal + Live Learning Roadmap -->
 <table>
@@ -51,7 +57,7 @@ Hi, I'm **Mallikarjuna Verma** (aka **StarrK**) — a **Computer Science &amp; E
     <td width="33%" valign="top">
       <sub><b>🟠 NOW BUILDING</b></sub><br/><br/>
       <b>JARVIS</b><br/>
-      <sub>Making my laptop feel like a voice-controlled AI workstation — HUD, memory, plugins, real actions.</sub>
+      <sub>Turning my laptop into a voice-controlled AI workstation — HUD, memory, plugins, real actions.</sub>
     </td>
     <td width="33%" valign="top">
       <sub><b>📚 NOW LEARNING</b></sub><br/><br/>
@@ -62,6 +68,41 @@ Hi, I'm **Mallikarjuna Verma** (aka **StarrK**) — a **Computer Science &amp; E
       <sub><b>🎧 MODE</b></sub><br/><br/>
       <b>Build / Learn / Ship</b><br/>
       <sub>Late-night coding energy, chai-level focus, and one more commit before sleep.</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+### Featured Drop — JARVIS
+
+<div align="center">
+  <a href="https://github.com/cypher-stark/jarvis-assistant">
+    <img src="https://img.shields.io/badge/OPEN_JARVIS_REPO-ff7b29?style=for-the-badge&logo=github&logoColor=0d1117" alt="Open JARVIS repo"/>
+  </a>
+</div>
+
+<br/>
+
+> **JARVIS** is my personal AI assistant project — real-time voice, native Qt HUD, 3D orb, memory, plugins, local/online brain, and full system control.  
+> Built to feel less like a chatbot and more like a command center.
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <sub><b>WHAT IT CAN DO</b></sub><br/><br/>
+      • Real-time voice conversation (Gemini Live)<br/>
+      • Local speech support (Whisper + Piper)<br/>
+      • Native Qt HUD + 3D orb interface<br/>
+      • Plugins, memory, routines, and system actions<br/>
+      • Secure local dashboard + desktop control
+    </td>
+    <td width="50%" valign="top">
+      <sub><b>WHY I'M BUILDING IT</b></sub><br/><br/>
+      • I wanted an assistant that actually <i>does</i> things<br/>
+      • To learn by shipping a real, complex project<br/>
+      • To mix AI + systems + UI into one product<br/>
+      • To build something I'd personally use every day
     </td>
   </tr>
 </table>
@@ -167,6 +208,16 @@ cd starrk-assistant && ./run-hub.sh   # Windows: run-hub.bat
   <img height="154" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cypher-stark&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff8a3d&text_color=c9d1d9" alt="Top languages"/>
   <br/>
   <img src="https://streak-stats.demolab.com/?user=cypher-stark&hide_border=true&background=0d1117&ring=ff7b29&fire=ff8a3d&currStreakNum=f8fafc&sideNums=ffb066&currStreakLabel=ff8a3d&sideLabels=8b949e&dates=6e7681" alt="Contribution streak"/>
+</div>
+
+<br/>
+
+### Let's Connect
+
+<div align="center">
+  <a href="https://github.com/cypher-stark"><img src="https://img.shields.io/badge/GitHub-cypher--stark-0d1117?style=for-the-badge&logo=github&logoColor=ff8a3d" alt="GitHub"/></a>
+  <a href="https://cypher-stark.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-0d1117?style=for-the-badge&logo=googlechrome&logoColor=ff8a3d" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/mallikarjuna-verma-78a7a5425/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=ff8a3d" alt="LinkedIn"/></a>
 </div>
 
 <br/>
