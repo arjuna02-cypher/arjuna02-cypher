@@ -1,64 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 278" width="420" height="278" role="img" aria-label="CSE Learning Roadmap: C++ to DSA, Python, NumPy, PyCharm, and Rust">
-  <rect x="0.5" y="0.5" width="419" height="277" rx="12" fill="#0d1117" stroke="#222b38"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 278" width="420" height="278" role="img" aria-label="Aggressive learning roadmap">
+  <defs>
+    <linearGradient id="rg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7b29" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff7b29" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="419" height="277" rx="12" fill="#0b0f14" stroke="#2a3442"/>
+  <rect x="1" y="1" width="418" height="276" rx="11" fill="url(#rg)" opacity="0.35"/>
 
-  <!-- Header -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <circle cx="22" cy="24" r="3" fill="#ff7b29">
-      <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+    <circle cx="22" cy="24" r="3.5" fill="#ff7b29">
+      <animate attributeName="opacity" values="0.25;1;0.25" dur="1.4s" repeatCount="indefinite"/>
     </circle>
-    <text x="33" y="28" fill="#ffad70" font-size="10" letter-spacing="1.8">LEARNING ROADMAP</text>
-    <text x="398" y="28" text-anchor="end" fill="#6e7681" font-size="9.5" letter-spacing="1">2026 → 2027</text>
+    <text x="33" y="28" fill="#ffad70" font-size="10" letter-spacing="1.8">MISSION ROADMAP</text>
+    <text x="398" y="28" text-anchor="end" fill="#7d8795" font-size="9.5" letter-spacing="1">NO EXCUSES</text>
   </g>
-  <line x1="18" y1="40" x2="402" y2="40" stroke="#1e2733"/>
+  <line x1="18" y1="40" x2="402" y2="40" stroke="#263041"/>
 
-  <!-- Vertical timeline rail -->
   <line x1="42" y1="68" x2="42" y2="232" stroke="#273142" stroke-width="1.5"/>
-  <line x1="42" y1="68" x2="42" y2="232" stroke="#ff7b29" stroke-width="1.8" stroke-dasharray="18 180">
-    <animate attributeName="stroke-dashoffset" values="198;0" dur="4s" repeatCount="indefinite"/>
+  <line x1="42" y1="68" x2="42" y2="232" stroke="#ff7b29" stroke-width="2" stroke-dasharray="22 176">
+    <animate attributeName="stroke-dashoffset" values="198;0" dur="3s" repeatCount="indefinite"/>
   </line>
 
-  <!-- Step 01: C++ (NOW) -->
   <g transform="translate(0, 56)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
     <circle cx="42" cy="18" r="7" fill="#ff7b29" fill-opacity="0.22" stroke="#ff7b29" stroke-width="1.5">
-      <animate attributeName="r" values="6;9;6" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="6;10;6" dur="1.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="42" cy="18" r="3" fill="#ffad70"/>
-    <rect x="64" y="0" width="334" height="36" rx="7" fill="#17110d" stroke="#ff7b29" stroke-opacity="0.55"/>
+    <circle cx="42" cy="18" r="3" fill="#ffb066"/>
+    <rect x="64" y="0" width="334" height="36" rx="7" fill="#17110d" stroke="#ff7b29" stroke-opacity="0.7"/>
     <text x="78" y="16" fill="#f8fafc" font-size="11.5" font-weight="700">01 · C++</text>
-    <text x="78" y="29" fill="#8b949e" font-size="9">Loops · Functions · Pointers · STL</text>
-    <rect x="342" y="10" width="44" height="16" rx="4" fill="#ff7b29" fill-opacity="0.2"/>
-    <text x="364" y="21" text-anchor="middle" fill="#ffad70" font-size="8.5" font-weight="700">NOW</text>
+    <text x="78" y="29" fill="#9aa4b2" font-size="9">Loops · Functions · Pointers · STL · Discipline</text>
+    <rect x="326" y="10" width="60" height="16" rx="4" fill="#ff7b29" fill-opacity="0.22"/>
+    <text x="356" y="21" text-anchor="middle" fill="#ffad70" font-size="8.5" font-weight="700">LOCKED IN</text>
   </g>
 
-  <!-- Step 02: DSA -->
   <g transform="translate(0, 106)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
     <circle cx="42" cy="18" r="4.5" fill="#0d1117" stroke="#ff8a3d" stroke-width="1.5"/>
-    <rect x="64" y="0" width="334" height="36" rx="7" fill="#131922" stroke="#2a3547"/>
-    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="600">02 · DSA</text>
-    <text x="78" y="29" fill="#8b949e" font-size="9">Arrays · Trees · Graphs · DP</text>
-    <rect x="340" y="10" width="46" height="16" rx="4" fill="#1f2937"/>
-    <text x="363" y="21" text-anchor="middle" fill="#c9d1d9" font-size="8.5">NEXT</text>
+    <rect x="64" y="0" width="334" height="36" rx="7" fill="#121821" stroke="#344152"/>
+    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="700">02 · DSA</text>
+    <text x="78" y="29" fill="#9aa4b2" font-size="9">Arrays · Trees · Graphs · DP · Speed</text>
+    <rect x="324" y="10" width="62" height="16" rx="4" fill="#1f2937"/>
+    <text x="355" y="21" text-anchor="middle" fill="#f0c28a" font-size="8.5" font-weight="700">NEXT TARGET</text>
   </g>
 
-  <!-- Step 03: Python + NumPy + PyCharm -->
   <g transform="translate(0, 156)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <circle cx="42" cy="18" r="4.5" fill="#0d1117" stroke="#6e7681" stroke-width="1.5"/>
-    <rect x="64" y="0" width="334" height="36" rx="7" fill="#131922" stroke="#2a3547"/>
-    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="600">03 · Python · NumPy · PyCharm</text>
-    <text x="78" y="29" fill="#8b949e" font-size="9">Deeper Python · Data · Clean workflows</text>
+    <circle cx="42" cy="18" r="4.5" fill="#0d1117" stroke="#7d8795" stroke-width="1.5"/>
+    <rect x="64" y="0" width="334" height="36" rx="7" fill="#121821" stroke="#2a3547"/>
+    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="700">03 · Python · NumPy · PyCharm</text>
+    <text x="78" y="29" fill="#9aa4b2" font-size="9">Build faster · think sharper · ship smarter</text>
     <rect x="334" y="10" width="52" height="16" rx="4" fill="#1f2937"/>
-    <text x="360" y="21" text-anchor="middle" fill="#8b949e" font-size="8.5">QUEUED</text>
+    <text x="360" y="21" text-anchor="middle" fill="#9aa4b2" font-size="8.5">QUEUED</text>
   </g>
 
-  <!-- Step 04: Rust -->
   <g transform="translate(0, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <circle cx="42" cy="18" r="4.5" fill="#0d1117" stroke="#6e7681" stroke-width="1.5"/>
-    <rect x="64" y="0" width="334" height="36" rx="7" fill="#131922" stroke="#2a3547"/>
-    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="600">04 · Rust</text>
-    <text x="78" y="29" fill="#8b949e" font-size="9">Ownership · Memory safety · Fast CLI</text>
+    <circle cx="42" cy="18" r="4.5" fill="#0d1117" stroke="#7d8795" stroke-width="1.5"/>
+    <rect x="64" y="0" width="334" height="36" rx="7" fill="#121821" stroke="#2a3547"/>
+    <text x="78" y="16" fill="#e6edf3" font-size="11.5" font-weight="700">04 · Rust</text>
+    <text x="78" y="29" fill="#9aa4b2" font-size="9">Ownership · safety · performance · power</text>
     <rect x="334" y="10" width="52" height="16" rx="4" fill="#1f2937"/>
-    <text x="360" y="21" text-anchor="middle" fill="#8b949e" font-size="8.5">FUTURE</text>
+    <text x="360" y="21" text-anchor="middle" fill="#9aa4b2" font-size="8.5">LOCKED</text>
   </g>
 
-  <text x="210" y="262" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" letter-spacing="0.8">step by step · consistency over hype</text>
+  <text x="210" y="262" text-anchor="middle" fill="#7d8795" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.8" letter-spacing="1">CONSISTENCY &gt; MOTIVATION</text>
 </svg>
