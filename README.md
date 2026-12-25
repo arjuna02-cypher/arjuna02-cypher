@@ -206,7 +206,7 @@ cd flashcard-study-app
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=cypher-stark&bg_color=0d1117&color=c9d1d9&line=ff7b29&point=ffb066&area=true&hide_border=true" width="100%" alt="Activity graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cypher-stark&theme=github_dark" width="100%" alt="Profile details / activity graph"/>
 </div>
 
 <br/>
